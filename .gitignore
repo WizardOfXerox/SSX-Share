@@ -1,0 +1,9 @@
+# OS metadata files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Temporary and log files
+*.tmp
+*.log
